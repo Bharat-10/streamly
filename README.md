@@ -5,6 +5,18 @@ A full-stack social media platform for photos, videos, reels and 24-hour stories
 **Backend:** Java 25, Spring Boot 4, Spring Security (JWT), Spring Data JPA, MySQL, Elasticsearch, AWS S3
 **Frontend:** React 19, Vite, TanStack Query, React Router, Tailwind CSS
 
+## Benchmarks
+
+Load-tested with [k6](https://k6.io) at 50 concurrent users for 30 s against 2,000 seeded users and 40,000 posts.
+Method, raw numbers and how to reproduce: [`backend/load-tests`](backend/load-tests/README.md).
+
+| | Result |
+|---|---|
+| Home feed N+1 fix (`GET /api/posts`, 20 posts per page) | SQL queries per request 79 → 5 (−94%), p95 879 → 265 ms (−70%), 66 → 218 req/s (3.3×) |
+| Typo search: 200 username searches with one typo each | Elasticsearch 200/200 (100%) vs. SQL `LIKE` 11/200 (5.5%) |
+| Search under load | 499 req/s; user search p95 43 ms, post search p95 210 ms |
+| Unit tests | 35 JUnit 5 / Mockito tests, 89% line coverage on the core services (`mvnw test` + JaCoCo) |
+
 ## Features
 
 - **Auth** — signup/login with BCrypt-hashed passwords; 15-minute JWT access tokens and 7-day refresh tokens that rotate on every use. Reusing an already-used refresh token revokes all of that user's sessions.
