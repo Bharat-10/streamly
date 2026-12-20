@@ -1,0 +1,1002 @@
+[
+{
+"query": "anjali_ehta",
+"expected": "anjali_mehta",
+"typo": "del"
+},
+{
+"query": "mia_knig",
+"expected": "mia_king",
+"typo": "swap"
+},
+{
+"query": "mimaishra",
+"expected": "miamishra",
+"typo": "swap"
+},
+{
+"query": "grace_joznson",
+"expected": "grace_johnson",
+"typo": "sub"
+},
+{
+"query": "zara_brmown58",
+"expected": "zara_brown58",
+"typo": "ins"
+},
+{
+"query": "rpyan_mehta",
+"expected": "ryan_mehta",
+"typo": "ins"
+},
+{
+"query": "gchloe_martin39",
+"expected": "chloe_martin39",
+"typo": "ins"
+},
+{
+"query": "samper_wright85",
+"expected": "sameer_wright85",
+"typo": "sub"
+},
+{
+"query": "smranpatel",
+"expected": "simranpatel",
+"typo": "del"
+},
+{
+"query": "sakshi_misrha",
+"expected": "sakshi_mishra",
+"typo": "swap"
+},
+{
+"query": "nakhil_singh",
+"expected": "nikhil_singh",
+"typo": "sub"
+},
+{
+"query": "rohanbos",
+"expected": "rohanbose",
+"typo": "del"
+},
+{
+"query": "rohan_tright",
+"expected": "rohan_wright",
+"typo": "sub"
+},
+{
+"query": "dhepakiyer",
+"expected": "deepakiyer",
+"typo": "sub"
+},
+{
+"query": "diuvya_pillai",
+"expected": "divya_pillai",
+"typo": "ins"
+},
+{
+"query": "aaravojhnson",
+"expected": "aaravjohnson",
+"typo": "swap"
+},
+{
+"query": "riya_josih",
+"expected": "riya_joshi",
+"typo": "swap"
+},
+{
+"query": "lqkshmi_bose",
+"expected": "lakshmi_bose",
+"typo": "sub"
+},
+{
+"query": "vivekshparma",
+"expected": "viveksharma",
+"typo": "ins"
+},
+{
+"query": "elo_iyer",
+"expected": "leo_iyer",
+"typo": "swap"
+},
+{
+"query": "snia_wright",
+"expected": "sonia_wright",
+"typo": "del"
+},
+{
+"query": "amit_rwight",
+"expected": "amit_wright",
+"typo": "swap"
+},
+{
+"query": "rajesh_pillafi",
+"expected": "rajesh_pillai",
+"typo": "ins"
+},
+{
+"query": "chlreiyer",
+"expected": "chloeiyer",
+"typo": "sub"
+},
+{
+"query": "pojoatiwari",
+"expected": "poojatiwari",
+"typo": "swap"
+},
+{
+"query": "daniel_vejma",
+"expected": "daniel_verma",
+"typo": "sub"
+},
+{
+"query": "alex_qaylor79",
+"expected": "alex_taylor79",
+"typo": "sub"
+},
+{
+"query": "lima_wright48",
+"expected": "liam_wright48",
+"typo": "swap"
+},
+{
+"query": "davdihall",
+"expected": "davidhall",
+"typo": "swap"
+},
+{
+"query": "kevin_misha",
+"expected": "kevin_mishra",
+"typo": "del"
+},
+{
+"query": "lakshmi_carte10",
+"expected": "lakshmi_carter10",
+"typo": "del"
+},
+{
+"query": "mohitbown",
+"expected": "mohitbrown",
+"typo": "del"
+},
+{
+"query": "varnagarwal",
+"expected": "varunagarwal",
+"typo": "del"
+},
+{
+"query": "vikraxm_bansal30",
+"expected": "vikram_bansal30",
+"typo": "ins"
+},
+{
+"query": "iooja_desai",
+"expected": "pooja_desai",
+"typo": "sub"
+},
+{
+"query": "vivegk_carter",
+"expected": "vivek_carter",
+"typo": "ins"
+},
+{
+"query": "deepak_plilai",
+"expected": "deepak_pillai",
+"typo": "swap"
+},
+{
+"query": "shrdya_joshi",
+"expected": "shreya_joshi",
+"typo": "sub"
+},
+{
+"query": "jack_pilai",
+"expected": "jack_pillai",
+"typo": "del"
+},
+{
+"query": "liam_yung",
+"expected": "liam_young",
+"typo": "del"
+},
+{
+"query": "karanwrght",
+"expected": "karanwright",
+"typo": "del"
+},
+{
+"query": "maria_lev",
+"expected": "maria_lee",
+"typo": "sub"
+},
+{
+"query": "aimt_patel42",
+"expected": "amit_patel42",
+"typo": "swap"
+},
+{
+"query": "laura_txwari",
+"expected": "laura_tiwari",
+"typo": "sub"
+},
+{
+"query": "sarrao",
+"expected": "sararao",
+"typo": "del"
+},
+{
+"query": "david_ptel",
+"expected": "david_patel",
+"typo": "del"
+},
+{
+"query": "dviya_bose15",
+"expected": "divya_bose15",
+"typo": "swap"
+},
+{
+"query": "ravi_marmtin",
+"expected": "ravi_martin",
+"typo": "ins"
+},
+{
+"query": "gaurav_malhofra",
+"expected": "gaurav_malhotra",
+"typo": "sub"
+},
+{
+"query": "amtwalker",
+"expected": "amitwalker",
+"typo": "del"
+},
+{
+"query": "litmwilson",
+"expected": "liamwilson",
+"typo": "sub"
+},
+{
+"query": "vitkram_jain",
+"expected": "vikram_jain",
+"typo": "ins"
+},
+{
+"query": "aditiedesai",
+"expected": "aditidesai",
+"typo": "ins"
+},
+{
+"query": "riya_taylor47",
+"expected": "priya_taylor47",
+"typo": "del"
+},
+{
+"query": "mrasaxena",
+"expected": "miasaxena",
+"typo": "sub"
+},
+{
+"query": "aryanbown",
+"expected": "aryanbrown",
+"typo": "del"
+},
+{
+"query": "adii_chauhan68",
+"expected": "aditi_chauhan68",
+"typo": "del"
+},
+{
+"query": "ethag_bose91",
+"expected": "ethan_bose91",
+"typo": "sub"
+},
+{
+"query": "ravi_dsai77",
+"expected": "ravi_desai77",
+"typo": "del"
+},
+{
+"query": "ryanboes",
+"expected": "ryanbose",
+"typo": "swap"
+},
+{
+"query": "ohan_malhotra80",
+"expected": "rohan_malhotra80",
+"typo": "del"
+},
+{
+"query": "lucas_saexna",
+"expected": "lucas_saxena",
+"typo": "swap"
+},
+{
+"query": "aarav_josehi",
+"expected": "aarav_joshi",
+"typo": "ins"
+},
+{
+"query": "chloe_desi",
+"expected": "chloe_desai",
+"typo": "del"
+},
+{
+"query": "sahil_hazl40",
+"expected": "sahil_hall40",
+"typo": "sub"
+},
+{
+"query": "tarun_saxea95",
+"expected": "tarun_saxena95",
+"typo": "del"
+},
+{
+"query": "sifranmartin",
+"expected": "simranmartin",
+"typo": "sub"
+},
+{
+"query": "rajesh_sthi99",
+"expected": "rajesh_sethi99",
+"typo": "del"
+},
+{
+"query": "sofia_mehba",
+"expected": "sofia_mehta",
+"typo": "sub"
+},
+{
+"query": "ryan_wrigth19",
+"expected": "ryan_wright19",
+"typo": "swap"
+},
+{
+"query": "trarun_chopra53",
+"expected": "tarun_chopra53",
+"typo": "ins"
+},
+{
+"query": "kevgn_taylor41",
+"expected": "kevin_taylor41",
+"typo": "sub"
+},
+{
+"query": "amson_mehta",
+"expected": "mason_mehta",
+"typo": "swap"
+},
+{
+"query": "jamesneloon",
+"expected": "jamesnelson",
+"typo": "sub"
+},
+{
+"query": "locashall",
+"expected": "lucashall",
+"typo": "sub"
+},
+{
+"query": "anna_mith",
+"expected": "anna_smith",
+"typo": "del"
+},
+{
+"query": "manishtirwari",
+"expected": "manishtiwari",
+"typo": "ins"
+},
+{
+"query": "daniel_iyher",
+"expected": "daniel_iyer",
+"typo": "ins"
+},
+{
+"query": "anjali_signh",
+"expected": "anjali_singh",
+"typo": "swap"
+},
+{
+"query": "anjalipndey",
+"expected": "anjalipandey",
+"typo": "del"
+},
+{
+"query": "emily_mhta",
+"expected": "emily_mehta",
+"typo": "del"
+},
+{
+"query": "laura_rpddy",
+"expected": "laura_reddy",
+"typo": "sub"
+},
+{
+"query": "rvai_smith49",
+"expected": "ravi_smith49",
+"typo": "swap"
+},
+{
+"query": "kevinmlhotra",
+"expected": "kevinmalhotra",
+"typo": "del"
+},
+{
+"query": "sonwa_smith25",
+"expected": "sonia_smith25",
+"typo": "sub"
+},
+{
+"query": "oilvia_hall",
+"expected": "olivia_hall",
+"typo": "swap"
+},
+{
+"query": "tarun_ing",
+"expected": "tarun_king",
+"typo": "del"
+},
+{
+"query": "zoking",
+"expected": "zoeking",
+"typo": "del"
+},
+{
+"query": "divyabaer",
+"expected": "divyabaker",
+"typo": "del"
+},
+{
+"query": "sureshpande",
+"expected": "sureshpandey",
+"typo": "del"
+},
+{
+"query": "tanvi_iper13",
+"expected": "tanvi_iyer13",
+"typo": "sub"
+},
+{
+"query": "priabaker",
+"expected": "priyabaker",
+"typo": "del"
+},
+{
+"query": "emily_sith5",
+"expected": "emily_smith5",
+"typo": "del"
+},
+{
+"query": "aarav_nadams",
+"expected": "aarav_adams",
+"typo": "ins"
+},
+{
+"query": "snehallen",
+"expected": "snehaallen",
+"typo": "del"
+},
+{
+"query": "rhoan_smith",
+"expected": "rohan_smith",
+"typo": "swap"
+},
+{
+"query": "hsreya_chopra",
+"expected": "shreya_chopra",
+"typo": "swap"
+},
+{
+"query": "sofia_bowse13",
+"expected": "sofia_bose13",
+"typo": "ins"
+},
+{
+"query": "manish_lumar",
+"expected": "manish_kumar",
+"typo": "sub"
+},
+{
+"query": "lucas_caretr45",
+"expected": "lucas_carter45",
+"typo": "swap"
+},
+{
+"query": "nhah_brown",
+"expected": "noah_brown",
+"typo": "sub"
+},
+{
+"query": "djniel_gupta",
+"expected": "daniel_gupta",
+"typo": "sub"
+},
+{
+"query": "asnjaysethi",
+"expected": "sanjaysethi",
+"typo": "swap"
+},
+{
+"query": "mijain",
+"expected": "miajain",
+"typo": "del"
+},
+{
+"query": "varun_kng",
+"expected": "varun_king",
+"typo": "del"
+},
+{
+"query": "shreyaesthi",
+"expected": "shreyasethi",
+"typo": "swap"
+},
+{
+"query": "mariameha",
+"expected": "mariamehta",
+"typo": "del"
+},
+{
+"query": "gauravmalhoktra",
+"expected": "gauravmalhotra",
+"typo": "ins"
+},
+{
+"query": "rohabsmith",
+"expected": "rohansmith",
+"typo": "sub"
+},
+{
+"query": "neha_meta",
+"expected": "neha_mehta",
+"typo": "del"
+},
+{
+"query": "amit_aadav",
+"expected": "amit_yadav",
+"typo": "sub"
+},
+{
+"query": "neha_dgarwal",
+"expected": "neha_agarwal",
+"typo": "sub"
+},
+{
+"query": "aitichopra",
+"expected": "aditichopra",
+"typo": "del"
+},
+{
+"query": "lcuas_carter",
+"expected": "lucas_carter",
+"typo": "swap"
+},
+{
+"query": "kpriyasaxena",
+"expected": "priyasaxena",
+"typo": "ins"
+},
+{
+"query": "rahutl_carter",
+"expected": "rahul_carter",
+"typo": "ins"
+},
+{
+"query": "ucasbrown",
+"expected": "lucasbrown",
+"typo": "del"
+},
+{
+"query": "ianair",
+"expected": "mianair",
+"typo": "del"
+},
+{
+"query": "danil_agarwal",
+"expected": "daniel_agarwal",
+"typo": "del"
+},
+{
+"query": "mehratiwari",
+"expected": "meeratiwari",
+"typo": "sub"
+},
+{
+"query": "divynaair",
+"expected": "divyanair",
+"typo": "swap"
+},
+{
+"query": "rialee",
+"expected": "riyalee",
+"typo": "del"
+},
+{
+"query": "soniaadavms",
+"expected": "soniaadams",
+"typo": "ins"
+},
+{
+"query": "pooj_khanna",
+"expected": "pooja_khanna",
+"typo": "del"
+},
+{
+"query": "laex_adams",
+"expected": "alex_adams",
+"typo": "swap"
+},
+{
+"query": "akvya_yadav",
+"expected": "kavya_yadav",
+"typo": "swap"
+},
+{
+"query": "yoah_gupta85",
+"expected": "noah_gupta85",
+"typo": "sub"
+},
+{
+"query": "vivek_alln36",
+"expected": "vivek_allen36",
+"typo": "del"
+},
+{
+"query": "aryoanbansal",
+"expected": "aryanbansal",
+"typo": "ins"
+},
+{
+"query": "julia_wrighv",
+"expected": "julia_wright",
+"typo": "sub"
+},
+{
+"query": "priyanelsopn",
+"expected": "priyanelson",
+"typo": "ins"
+},
+{
+"query": "sakshi_gujpta",
+"expected": "sakshi_gupta",
+"typo": "ins"
+},
+{
+"query": "ishan_mishra61",
+"expected": "ishaan_mishra61",
+"typo": "del"
+},
+{
+"query": "alex_waker",
+"expected": "alex_walker",
+"typo": "del"
+},
+{
+"query": "ulcas_sharma",
+"expected": "lucas_sharma",
+"typo": "swap"
+},
+{
+"query": "shasaxena",
+"expected": "ishasaxena",
+"typo": "del"
+},
+{
+"query": "taruo_desai",
+"expected": "tarun_desai",
+"typo": "sub"
+},
+{
+"query": "ehapatel",
+"expected": "nehapatel",
+"typo": "del"
+},
+{
+"query": "zara_boqe",
+"expected": "zara_bose",
+"typo": "sub"
+},
+{
+"query": "gauravchahuan",
+"expected": "gauravchauhan",
+"typo": "swap"
+},
+{
+"query": "krishna_bake",
+"expected": "krishna_baker",
+"typo": "del"
+},
+{
+"query": "ajckscott",
+"expected": "jackscott",
+"typo": "swap"
+},
+{
+"query": "lefomehta",
+"expected": "leomehta",
+"typo": "ins"
+},
+{
+"query": "aditm_green",
+"expected": "aditi_green",
+"typo": "sub"
+},
+{
+"query": "tarunchahuan",
+"expected": "tarunchauhan",
+"typo": "swap"
+},
+{
+"query": "kevni_desai",
+"expected": "kevin_desai",
+"typo": "swap"
+},
+{
+"query": "sofih_kumar",
+"expected": "sofia_kumar",
+"typo": "sub"
+},
+{
+"query": "loe_hall",
+"expected": "leo_hall",
+"typo": "swap"
+},
+{
+"query": "aryan_milson",
+"expected": "aryan_wilson",
+"typo": "sub"
+},
+{
+"query": "ethanjajn",
+"expected": "ethanjain",
+"typo": "sub"
+},
+{
+"query": "zoecott",
+"expected": "zoescott",
+"typo": "del"
+},
+{
+"query": "bjn_pillai",
+"expected": "ben_pillai",
+"typo": "sub"
+},
+{
+"query": "menra_kumar42",
+"expected": "meera_kumar42",
+"typo": "sub"
+},
+{
+"query": "sanjaybdams",
+"expected": "sanjayadams",
+"typo": "sub"
+},
+{
+"query": "thomsa_lee",
+"expected": "thomas_lee",
+"typo": "swap"
+},
+{
+"query": "lkshmi_das23",
+"expected": "lakshmi_das23",
+"typo": "del"
+},
+{
+"query": "aditya_chauan",
+"expected": "aditya_chauhan",
+"typo": "del"
+},
+{
+"query": "neha_mxalhotra33",
+"expected": "neha_malhotra33",
+"typo": "ins"
+},
+{
+"query": "nojah_pillai",
+"expected": "noah_pillai",
+"typo": "ins"
+},
+{
+"query": "avi_rao81",
+"expected": "ravi_rao81",
+"typo": "del"
+},
+{
+"query": "manish_siengh",
+"expected": "manish_singh",
+"typo": "ins"
+},
+{
+"query": "grade_jain54",
+"expected": "grace_jain54",
+"typo": "sub"
+},
+{
+"query": "eash_mehta",
+"expected": "yash_mehta",
+"typo": "sub"
+},
+{
+"query": "irya_lee50",
+"expected": "riya_lee50",
+"typo": "swap"
+},
+{
+"query": "akashagrarwal",
+"expected": "akashagarwal",
+"typo": "ins"
+},
+{
+"query": "vasonjoshi",
+"expected": "masonjoshi",
+"typo": "sub"
+},
+{
+"query": "rohanredy",
+"expected": "rohanreddy",
+"typo": "del"
+},
+{
+"query": "nseha_malhotra62",
+"expected": "sneha_malhotra62",
+"typo": "swap"
+},
+{
+"query": "oxliviadas",
+"expected": "oliviadas",
+"typo": "ins"
+},
+{
+"query": "mason_jaic34",
+"expected": "mason_jain34",
+"typo": "sub"
+},
+{
+"query": "ayeszha_tiwari",
+"expected": "ayesha_tiwari",
+"typo": "ins"
+},
+{
+"query": "taruhmalhotra",
+"expected": "tarunmalhotra",
+"typo": "sub"
+},
+{
+"query": "kevnpatel",
+"expected": "kevinpatel",
+"typo": "del"
+},
+{
+"query": "krishnamgreen",
+"expected": "krishnagreen",
+"typo": "ins"
+},
+{
+"query": "krishna_wrown",
+"expected": "krishna_brown",
+"typo": "sub"
+},
+{
+"query": "inkhil_sharma",
+"expected": "nikhil_sharma",
+"typo": "swap"
+},
+{
+"query": "anaking",
+"expected": "annaking",
+"typo": "del"
+},
+{
+"query": "ethan_atel41",
+"expected": "ethan_patel41",
+"typo": "del"
+},
+{
+"query": "hloe_desai79",
+"expected": "chloe_desai79",
+"typo": "del"
+},
+{
+"query": "pmeeraking",
+"expected": "meeraking",
+"typo": "ins"
+},
+{
+"query": "krishnawrihgt",
+"expected": "krishnawright",
+"typo": "swap"
+},
+{
+"query": "anawya_king",
+"expected": "ananya_king",
+"typo": "sub"
+},
+{
+"query": "masown_patel97",
+"expected": "mason_patel97",
+"typo": "ins"
+},
+{
+"query": "aditivemra",
+"expected": "aditiverma",
+"typo": "swap"
+},
+{
+"query": "aarav_shyarma",
+"expected": "aarav_sharma",
+"typo": "ins"
+},
+{
+"query": "leo_kgng",
+"expected": "leo_king",
+"typo": "sub"
+},
+{
+"query": "tnavi_malhotra31",
+"expected": "tanvi_malhotra31",
+"typo": "swap"
+},
+{
+"query": "jemily_martin",
+"expected": "emily_martin",
+"typo": "ins"
+},
+{
+"query": "kqabir_yadav",
+"expected": "kabir_yadav",
+"typo": "ins"
+},
+{
+"query": "manimsh_khanna",
+"expected": "manish_khanna",
+"typo": "ins"
+},
+{
+"query": "aryncarter",
+"expected": "aryancarter",
+"typo": "del"
+},
+{
+"query": "varunscotc",
+"expected": "varunscott",
+"typo": "sub"
+},
+{
+"query": "jack_misha",
+"expected": "jack_mishra",
+"typo": "del"
+},
+{
+"query": "rajesh_tayor52",
+"expected": "rajesh_taylor52",
+"typo": "del"
+},
+{
+"query": "kbair_kapoor",
+"expected": "kabir_kapoor",
+"typo": "swap"
+},
+{
+"query": "adiytasingh",
+"expected": "adityasingh",
+"typo": "swap"
+},
+{
+"query": "sanjaygmupta",
+"expected": "sanjaygupta",
+"typo": "ins"
+},
+{
+"query": "mib_smith",
+"expected": "mia_smith",
+"typo": "sub"
+},
+{
+"query": "noahnaimr",
+"expected": "noahnair",
+"typo": "ins"
+},
+{
+"query": "thomas_illai1",
+"expected": "thomas_pillai1",
+"typo": "del"
+}
+]

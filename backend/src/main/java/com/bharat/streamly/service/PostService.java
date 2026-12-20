@@ -12,6 +12,7 @@ import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Pageable;
+import org.springframework.data.domain.Slice;
 import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 import org.springframework.web.multipart.MultipartFile;
@@ -64,7 +65,15 @@ public class PostService {
 
     }
 
+    // Single post (create / getById): 3 small queries are fine here.
     private PostResponse toPostResponse(Post post) {
+        return toPostResponse(post,
+                postLikeRepository.countByPostId(post.getId()),
+                postLikeRepository.existsByUserIdAndPostId(SecurityUtils.currentUserId(), post.getId()),
+                commentRepository.countByPostId(post.getId()));
+    }
+
+    private PostResponse toPostResponse(Post post, long likeCount, boolean likedByMe, long commentCount) {
         return new PostResponse(
                 post.getId(),
                 post.getType(),
@@ -75,11 +84,35 @@ public class PostService {
                 post.getUser().getId(),
                 post.getUser().getUsername(),
                 post.getCreatedAt(),
-                postLikeRepository.countByPostId(post.getId()),
-                postLikeRepository.existsByUserIdAndPostId(SecurityUtils.currentUserId(), post.getId()),
-                commentRepository.countByPostId(post.getId())
+                likeCount,
+                likedByMe,
+                commentCount
         );
+    }
 
+    // A whole page of posts: 3 batch queries in total instead of 3 per post (fixes the N+1 problem).
+    private List<PostResponse> toPostResponses(List<Post> posts) {
+        if (posts.isEmpty()) {
+            return List.of();
+        }
+        List<Long> ids = posts.stream().map(Post::getId).toList();
+        Map<Long, Long> likeCounts = toCountMap(postLikeRepository.countByPostIds(ids));
+        Map<Long, Long> commentCounts = toCountMap(commentRepository.countByPostIds(ids));
+        Set<Long> likedByMe = new HashSet<>(postLikeRepository.findLikedPostIds(SecurityUtils.currentUserId(), ids));
+        return posts.stream()
+                .map(post -> toPostResponse(post,
+                        likeCounts.getOrDefault(post.getId(), 0L),
+                        likedByMe.contains(post.getId()),
+                        commentCounts.getOrDefault(post.getId(), 0L)))
+                .toList();
+    }
+
+    private static Map<Long, Long> toCountMap(List<Object[]> rows) {
+        Map<Long, Long> counts = new HashMap<>();
+        for (Object[] row : rows) {
+            counts.put((Long) row[0], (Long) row[1]);
+        }
+        return counts;
     }
 
     public PostResponse getById(Long id) {
@@ -94,8 +127,8 @@ public class PostService {
         }
         List<Long> userIds = follows.stream().map(x -> x.getFollowee().getId()).toList();
         Pageable pageable = PageRequest.of(page, Math.min(size, 50), Sort.by("createdAt").descending());
-        Page<Post> result = postRepository.findByUserIdInAndTypeNot(userIds, PostType.STORY, pageable);
-        List<PostResponse> postResponseList = result.getContent().stream().map(this::toPostResponse).toList();
+        Slice<Post> result = postRepository.findByUserIdInAndTypeNot(userIds, PostType.STORY, pageable);
+        List<PostResponse> postResponseList = toPostResponses(result.getContent());
         return new PostPageResponse(postResponseList, page, result.hasNext());
     }
 
@@ -123,15 +156,15 @@ public class PostService {
     public PostPageResponse userPosts(String username, int page, int size) {
         User user = userService.getByUsername(username);
         Pageable pageable = PageRequest.of(page, Math.min(size, 50), Sort.by("createdAt").descending());
-        Page<Post> result = postRepository.findByUserIdAndTypeNot(user.getId(), PostType.STORY, pageable);
-        List<PostResponse> postResponseList = result.getContent().stream().map(this::toPostResponse).toList();
+        Slice<Post> result = postRepository.findByUserIdAndTypeNot(user.getId(), PostType.STORY, pageable);
+        List<PostResponse> postResponseList = toPostResponses(result.getContent());
         return new PostPageResponse(postResponseList, page, result.hasNext());
     }
 
     public PostPageResponse reels(int page, int size) {
         Pageable pageable = PageRequest.of(page, Math.min(size, 50), Sort.by("createdAt").descending());
-        Page<Post> result = postRepository.findByType(PostType.REEL, pageable);
-        List<PostResponse> postResponseList = result.getContent().stream().map(this::toPostResponse).toList();
+        Slice<Post> result = postRepository.findByType(PostType.REEL, pageable);
+        List<PostResponse> postResponseList = toPostResponses(result.getContent());
         return new PostPageResponse(postResponseList, page, result.hasNext());
     }
 
@@ -166,10 +199,12 @@ public class PostService {
         Page<PostDocument> result = postSearchRepository.search(q, pageable);
         List<Long> ids = result.getContent().stream().map(PostDocument::getId).toList();
         Map<Long, Post> posts = new HashMap<>();
-        for (Post post : postRepository.findAllById(ids)) {
+        for (Post post : postRepository.findByIdIn(ids)) {
             posts.put(post.getId(), post);
         }
-        List<PostResponse> postResponseList = ids.stream().map(id -> toPostResponse(posts.get(id))).toList();
+        // Keep Elasticsearch's relevance order, and skip hits whose post no longer exists.
+        List<Post> ordered = ids.stream().map(posts::get).filter(Objects::nonNull).toList();
+        List<PostResponse> postResponseList = toPostResponses(ordered);
         return new PostPageResponse(postResponseList, page, result.hasNext());
     }
 }
