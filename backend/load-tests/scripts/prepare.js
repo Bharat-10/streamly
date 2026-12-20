@@ -1,11 +1,11 @@
 // One-time setup for the feed load test: creates the `loadtester` account and makes it
 // follow 50 seeded users. Safe to run more than once.
-// Run: k6 run prepare.js
+// Run (from load-tests): k6 run scripts/prepare.js
 import http from 'k6/http';
 import { check } from 'k6';
 
 const BASE = __ENV.BASE_URL || 'http://localhost:8080';
-const seeded = JSON.parse(open('./seed-usernames.json'));
+const seeded = JSON.parse(open('../data/seed-usernames.json'));
 const JSON_HEADERS = { headers: { 'Content-Type': 'application/json' } };
 
 export const options = { vus: 1, iterations: 1 };

@@ -1,5 +1,5 @@
 // k6 load test for the home feed: GET /api/posts?page=N&size=20 as the `loadtester` user.
-// Run prepare.js once first. Run: k6 run feed-test.js
+// Run scripts/prepare.js once first. Run (from load-tests): k6 run scripts/feed-test.js
 import http from 'k6/http';
 import { check } from 'k6';
 import { Trend, Counter, Rate } from 'k6/metrics';

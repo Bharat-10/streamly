@@ -2,18 +2,23 @@
 
 Benchmarks for Streamly's home feed and Elasticsearch search, using [k6](https://k6.io).
 
+## Folder layout
+
+- `scripts/`: k6 tests (`feed-test.js`, `search-test.js`, `prepare.js`) and PowerShell runners that also count SQL queries
+- `data/`: seed data (`seed.sql`, `seed-usernames.json`) and search test inputs (typo cases, SQL `LIKE` baseline)
+
 ## How to run
 
 1. Start MySQL and Elasticsearch: `docker compose up -d` (from the repo root)
-2. Seed data: `Get-Content -Raw .\seed.sql | docker exec -i streamly-mysql-1 mysql -uroot -proot streamly`
+2. Seed data (from this folder): `Get-Content -Raw .\data\seed.sql | docker exec -i streamly-mysql-1 mysql -uroot -proot streamly`
    (2,000 users, 40,000 posts, ~320K likes, 120K comments)
 3. Start the backend from `backend/` with `DB_PASSWORD=root`. The feed signs a media URL for every post; signing
    is local, so dummy `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY` values are enough for these tests.
    On startup the app re-indexes all posts and users into Elasticsearch.
 4. From this folder (Windows PowerShell):
-   - `k6 run prepare.js` once: creates the `loadtester` account and follows 50 seeded users
-   - `powershell -ExecutionPolicy Bypass -File .\run-feed-test.ps1`: feed test (10 s warm-up, then 30 s measured) and SQL SELECTs per request
-   - `powershell -ExecutionPolicy Bypass -File .\run-search-test.ps1`: typo recall + search load test, plus the SQL `LIKE` baseline
+   - `k6 run scripts/prepare.js` once: creates the `loadtester` account and follows 50 seeded users
+   - `powershell -ExecutionPolicy Bypass -File .\scripts\run-feed-test.ps1`: feed test (10 s warm-up, then 30 s measured) and SQL SELECTs per request
+   - `powershell -ExecutionPolicy Bypass -File .\scripts\run-search-test.ps1`: typo recall + search load test, plus the SQL `LIKE` baseline
 
 ## Results
 

@@ -2,14 +2,14 @@
 // 1) setup(): runs 200 username searches that each contain one typo, and counts how often the
 //    intended user is in the top 10 results (typo recall).
 // 2) default: 50 users run random typo searches on users and posts for 30 s (latency).
-// Run: k6 run search-test.js   (prepare.js must have been run once)
+// Run (from load-tests): k6 run scripts/search-test.js   (prepare.js must have been run once)
 import http from 'k6/http';
 import { check } from 'k6';
 import { Trend, Counter, Rate } from 'k6/metrics';
 
 const BASE = __ENV.BASE_URL || 'http://localhost:8080';
-const cases = JSON.parse(open('./typo-cases.json'));
-const postQueries = JSON.parse(open('./post-typo-queries.json'));
+const cases = JSON.parse(open('../data/typo-cases.json'));
+const postQueries = JSON.parse(open('../data/post-typo-queries.json'));
 
 const userSearch = new Trend('user_search_duration', true);
 const postSearch = new Trend('post_search_duration', true);

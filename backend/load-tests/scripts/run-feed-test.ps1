@@ -1,5 +1,6 @@
 # Runs the feed load test and reports how many SQL SELECTs each feed request cost.
-# Usage (from backend\load-tests):  powershell -ExecutionPolicy Bypass -File .\run-feed-test.ps1
+# Usage (from backend\load-tests):  powershell -ExecutionPolicy Bypass -File .\scripts\run-feed-test.ps1
+Set-Location $PSScriptRoot
 function Get-Selects {
     $line = docker exec streamly-mysql-1 mysql -uroot -proot -N -e "SHOW GLOBAL STATUS LIKE 'Com_select';" 2>$null
     return [int64](($line -split "\s+")[-1])

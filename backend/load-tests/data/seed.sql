@@ -1,5 +1,5 @@
 -- Streamly load-test seed data: 2,000 users, 40,000 posts (20 each), ~8 likes and 3 comments per post.
--- Run:  Get-Content -Raw .\seed.sql | docker exec -i streamly-mysql-1 mysql -uroot -proot streamly
+-- Run (from load-tests):  Get-Content -Raw .\data\seed.sql | docker exec -i streamly-mysql-1 mysql -uroot -proot streamly
 -- Seeded users have email @seed.streamly and cannot log in (dummy password hash).
 SET SESSION cte_max_recursion_depth = 100000;
 INSERT INTO users (email, username, password_hash, created_at) VALUES
